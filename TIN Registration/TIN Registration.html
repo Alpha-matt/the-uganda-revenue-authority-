@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uganda Revenue Authority | TIN Registration Portal</title>
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <header>
+        <img src="TIN.jpg" alt="Uganda Revenue Authority Logo">
+        <h1>TIN Registration Portal</h1>
+    </header>
+
+    
+    <div class="info-bar">
+        Have your National ID ready before starting.
+    </div>
+    <div class="form-container">
+        <form action="#" method="POST" enctype="multipart/form-data">
+            
+            
+            <div class="taxpayer-type-selector">
+                <div class="toggle-option">
+                    <input type="radio" id="individual" name="taxpayer_type" value="individual" checked>
+                    <label for="individual" class="toggle-label">Individual Taxpayer</label>
+                </div>
+                <div class="toggle-option">
+                    <input type="radio" id="business" name="taxpayer_type" value="business">
+                    <label for="business" class="toggle-label">Business Entity</label>
+                </div>
+            </div>
+
+           
+            <fieldset>
+                <legend>Section A: Individual Taxpayer Details</legend>
+                
+                <div class="form-group">
+                    <label for="fullname">Full Name (as per National ID) *</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="e.g. Namubiru Grace">
+                </div>
+
+                <div class="form-group">
+                    <label for="nin">National Identification Number (NIN) *</label>
+                    <input type="text" id="nin" name="nin" required pattern="[A-Z]{2}[A-Z0-9]{12}" title="Must be 14 characters: 2 capital letters followed by 12 letters or digits" placeholder="e.g. CM123456789ABC">
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth *</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Male" required> Male</label>
+                        <label><input type="radio" name="gender" value="Female" required> Female</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="district">District of Residence *</label>
+                    <select id="district" name="district" required>
+                        <option value="" disabled selected>-- Select District --</option>
+                        <option value="Kampala">Kampala</option>
+                        <option value="Wakiso">Wakiso</option>
+                        <option value="Mukono">Mukono</option>
+                        <option value="Jinja">Jinja</option>
+                        <option value="Gulu">Gulu</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="e.g. +256 700 123456">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="e.g. name@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="national_id_file">Upload National ID *</label>
+                    <input type="file" id="national_id_file" name="national_id_file" accept=".jpg,.pdf" required>
+                </div>
+            </fieldset>
+
+            
+            <button type="submit" class="btn-next">Next</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
